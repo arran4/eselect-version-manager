@@ -2,13 +2,13 @@
 
 Per-project versions of **Portage-installed** tools, managed through an `eselect` module and user-local PATH shims. The project does not install or download toolchains.
 
-**Status:** [initial implementation PR #1](https://github.com/arran4/eselect-version-manager/pull/1) has merged. The package is not yet released.
+**Releases:** See the [latest release](https://github.com/arran4/eselect-version-manager/releases/latest) for the current version.
 
-**Technical documentation:** [arran4.github.io/eselect-version-manager](https://arran4.github.io/eselect-version-manager/) (site available after GitHub Pages is enabled and the documentation workflow is deployed). The site is **generated** from the Markdown in [`docs/`](docs/) by GitHub Actions; edit the source Markdown rather than generated HTML.
+**Technical documentation:** [arran4.github.io/eselect-version-manager](https://arran4.github.io/eselect-version-manager/). The site is **generated** from the Markdown in [`docs/`](docs/) by GitHub Actions; edit the source Markdown rather than generated HTML.
 
 ## Quick start
 
-The [companion overlay](https://github.com/arran4/eselect-version-manager-overlay) contains the proposed `app-eselect/eselect-version-manager` ebuild. A normal Portage installation needs a published source archive and a generated Manifest; these are prepared by the first-release workflow.
+The [companion overlay](https://github.com/arran4/eselect-version-manager-overlay) contains `app-eselect/eselect-version-manager` ebuilds with the generated Manifest. A normal Portage installation uses the published source archive for the selected version.
 
 After installing the module on Gentoo:
 
